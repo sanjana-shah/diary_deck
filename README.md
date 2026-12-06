@@ -48,7 +48,7 @@ The API runs at http://127.0.0.1:8000. The backend reads `backend/.env` (not `.e
 | `GET /api/planners` | List planners (optional `size_id` filter) |
 | `GET /api/planners/{id}` | Fetch one planner |
 
-**Database setup.** The base `brands`, `planners` and `planner_sections` tables are not defined in this repo, so create them in your Postgres database first. Then run each statement in `backend/sql/002_verified_catalogue.sql` separately. The file only adds columns and is safe to rerun.
+**Database setup.** The database schema is not tracked in this repo (`backend/sql/` is git-ignored). Create the `brands`, `planners` and `planner_sections` tables in your Postgres database, including the columns the importer checks for. If any are missing, the importer lists them and tells you to add them first.
 
 **Importing the catalogue** (from `backend/`, with the venv active). The source data is `src/catalog.json`.
 
