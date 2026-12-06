@@ -96,8 +96,8 @@ footer{border-top:1px solid var(--line);min-width:0;gap:20px}
 .match-cover{background:none!important;border:0}
 .match-text{padding-inline:20px}
 .match-text .primary{font-size:15px;background:none;border:0;border-bottom:1px solid #92aa7c;border-radius:0;padding:0 0 4px;color:#5b7e40}
-.match-text>span,.compare-item>span{font-size:14px}
-.match-text>p{font-size:14px;line-height:1.6}
+.match-text span,.compare-item>span{font-size:14px}
+.match-text p{font-size:14px;line-height:1.6}
 .results-heading h2,.compare-heading h2{margin-top:0;font-size:34px}
 .compare-selector button{border-radius:0;border:0;background:none}
 .compare-selector button.selected{background:none;border:0;color:#4d6c36;text-decoration:underline;text-underline-offset:5px}

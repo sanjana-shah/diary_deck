@@ -64,9 +64,9 @@
   .catalogue-rail > .orientation-hint { box-sizing: border-box; width: 100%; max-width: none; margin: 0 0 6px; padding: 5px 8px; text-align: center; font: 11px/1.4 var(--play-font); color: var(--muted); background: #e5e9d5; border-radius: 4px; }
 
   /* Opening a book dedicates the whole screen to its reader. */
-  .shop-shell:has(:is(.scene-book, .scene-quiz)) > header, .shop-shell:has(:is(.scene-book, .scene-quiz)) .catalogue-rail { display: none; }
-  .shop-shell:has(:is(.scene-book, .scene-quiz)) main { position: fixed; inset: 0; padding: env(safe-area-inset-top) 0 env(safe-area-inset-bottom); display: grid; grid-template: minmax(0, 1fr) / minmax(0, 1fr); }
-  .shop-shell:has(:is(.scene-book, .scene-quiz)) .shop-window { border: 0; border-radius: 0; grid-template-rows: 42px minmax(0, 1fr); }
+  .shop-shell:has(:is(.scene-book, .scene-quiz, .scene-results)) > header, .shop-shell:has(:is(.scene-book, .scene-quiz, .scene-results)) .catalogue-rail { display: none; }
+  .shop-shell:has(:is(.scene-book, .scene-quiz, .scene-results)) main { position: fixed; inset: 0; padding: env(safe-area-inset-top) 0 env(safe-area-inset-bottom); display: grid; grid-template: minmax(0, 1fr) / minmax(0, 1fr); }
+  .shop-shell:has(:is(.scene-book, .scene-quiz, .scene-results)) .shop-window { border: 0; border-radius: 0; grid-template-rows: 42px minmax(0, 1fr); }
   .scene-book { grid-template-rows: 65px 42px minmax(0, 1fr) 44px; padding: 0 12px; }
   .book-heading h2 { font-size: 23px; margin-top: 4px; max-width: none; }
   .book-heading .eyebrow { font-size: 11px; }
@@ -161,4 +161,100 @@
   .scene-quiz .quiz-choices strong { font-size: 14px; }
   .scene-quiz .quiz-choices small { font-size: 11px; }
   .scene-quiz .quiz-choices .answer-key, .scene-quiz .quiz-choices > button > b { display: none; }
+}
+
+/* Recommendation copy varies by answer. Keep all text and actions reachable
+   even when a card is shorter than its contents. Only the copy scrolls;
+   the action row stays visible below it. */
+.scene-results .match-text { overflow: hidden; }
+.match-copy { min-height: 0; overflow-y: auto; overscroll-behavior: contain; flex: 1 1 auto; padding: 0 3px; }
+.match-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; padding: 6px 3px 3px; flex: 0 0 auto; }
+/* Both actions share one height and centre line, centred as a pair. */
+.scene-results .match-actions { justify-content: center; align-items: center; }
+.scene-results .match-actions > button { box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; min-height: 44px; margin: 0; align-self: center; line-height: 1.2; white-space: nowrap; }
+.scene-results .match-actions .primary { width: auto; flex: 0 0 auto; padding: 0 18px; }
+.scene-results .match-actions .find-on-shelf { flex: 0 0 auto; padding: 0 6px; background: none; border: 0; box-shadow: none; color: inherit; font: inherit; font-size: 13px; text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
+.scene-results .match-text h3 { overflow-wrap: anywhere; }
+
+/* Mobile shortlists use the full screen, like the quiz and book reader.
+   Reserve the button row before allocating space to recommendation copy. */
+@media (max-width: 950px) {
+  .scene-results { grid-template-rows: 76px minmax(0, 1fr) 48px; }
+  .scene-results .results-heading { padding: 10px 14px 0; }
+  .scene-results .results-heading h2 { margin: 0 0 5px; font-size: 25px; }
+  .scene-results .results-heading > p { line-height: 1.35; }
+  .scene-results .match-grid { grid-template-rows: minmax(0, 1fr); padding: 6px 12px; }
+  .scene-results .match-card { grid-template-rows: minmax(0, 1fr); min-width: 0; }
+  .scene-results .match-text { min-width: 0; padding: 10px; }
+  .scene-results .match-actions { gap: 4px 10px; }
+  .scene-results .results-footer { gap: 8px; padding: 0 12px; }
+}
+/* Only genuinely narrow cards get a full-width primary button. */
+@media (max-width: 480px) and (orientation: portrait) {
+  .scene-results .match-actions .primary { width: 100%; }
+  .scene-results .match-actions .find-on-shelf { padding: 0; }
+}
+@media (max-width: 950px) and (orientation: landscape) {
+  .scene-results { grid-template-rows: 56px minmax(0, 1fr) 42px; }
+  .scene-results .results-heading { padding-top: 4px; }
+  .scene-results .results-heading h2 { font-size: 21px; margin-bottom: 2px; }
+  .scene-results .results-heading > p { font-size: 12px; }
+  .scene-results .match-actions { flex-wrap: nowrap; }
+}
+
+/* Scroll cue: keep a thin scrollbar visible so clipped copy is discoverable. */
+.scene-results .match-copy { scrollbar-width: thin; scrollbar-color: #b9a77c #0000; }
+.scene-results .match-copy::-webkit-scrollbar { width: 5px; }
+.scene-results .match-copy::-webkit-scrollbar-thumb { background: #b9a77c; border-radius: 3px; }
+
+/* Book found from the shortlist: a visible marker that does not rely on focus rings. */
+.spine-button.is-found { outline: 3px solid #b8863b; outline-offset: 4px; }
+
+/* Landscape phones: lay the whole site out on a 375px-tall canvas and scale it to the
+   full screen height, so nothing scrolls. The canvas is at most 720px wide; any extra
+   screen width becomes even margins on the left and right. --fit and --fit-w are set
+   by fitLandscape() in main.js; media query and script must stay in step. */
+@media (max-width: 950px) and (orientation: landscape) and (max-height: 500px) {
+  html, body { height: 100%; margin: 0; overflow: hidden; background: var(--cream); }
+  .shop-shell {
+    position: fixed; left: 50%; top: 50%;
+    width: var(--fit-w, 720px); height: 375px; max-width: none; margin: 0; padding: 0 12px;
+    box-sizing: border-box; overflow: hidden;
+    transform: translate(-50%, -50%) scale(var(--fit, 1)); transform-origin: center;
+  }
+}
+
+/* Landscape canvas: compact the shortlist card so its copy fits without scrolling. */
+@media (max-width: 950px) and (orientation: landscape) and (max-height: 500px) {
+  .scene-results .match-text { padding: 6px 12px; }
+  .scene-results .match-text span { font-size: 11px; }
+  .scene-results .match-text h3 { font-size: 19px; line-height: 1.1; margin: 2px 0 4px; }
+  .scene-results .match-text ul { font-size: 12.5px; line-height: 1.3; margin: 0 0 4px; padding-left: 16px; }
+  .scene-results .match-text li + li { margin-top: 1px; }
+  .scene-results .match-text p { font-size: 12px; line-height: 1.3; margin: 0 0 2px; }
+  .scene-results .match-actions { padding: 2px 3px 0; }
+  .scene-results .match-actions > button { min-height: 36px; }
+  .scene-results .match-actions .primary { padding: 0 16px; }
+}
+
+/* Shortlist cover: keep the book's real proportions and centre it, instead of
+   stretching to the card height. The same sizing formula is used on the shelves. */
+@media (max-width: 950px) {
+  .scene-results .match-cover { display: flex; align-items: center; justify-content: center; }
+  .scene-results .match-cover .cover-holder { height: 100%; width: 100%; top: 0; margin: 0; align-items: center; }
+  .scene-results .match-cover .book-cover {
+    height: min(calc(100cqh * var(--relative-height)), calc(100cqw * var(--relative-width)));
+    width: auto; max-width: none; max-height: none; flex-shrink: 0;
+  }
+  /* Keep copy and buttons together, centred in the card, rather than split top and bottom. */
+  .scene-results .match-text { justify-content: center; gap: 10px; }
+  .scene-results .match-copy { flex: 0 1 auto; }
+}
+
+/* Portrait: stack the cover above the copy so a tall card has no empty gaps. */
+@media (max-width: 950px) and (orientation: portrait) {
+  .scene-results .match-card { grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 42%) minmax(0, 1fr); }
+  .scene-results .match-cover { height: 100%; border-right: 0; border-bottom: 1px solid #d1dac4; padding: 12px 8px; }
+  .scene-results .match-text { padding: 12px 16px; }
+  .scene-results .match-actions { justify-content: center; }
 }
