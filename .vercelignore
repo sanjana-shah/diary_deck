@@ -1,0 +1,10 @@
+# The frontend deployment only needs the Vite application.
+backend/
+node_modules/
+dist/
+.git/
+.vercel/
+.env*
+tests/
+PROJECT_PLAN.md
+.DS_Store

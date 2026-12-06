@@ -1,0 +1,12 @@
+.env*
+!.env.example
+!.env.local.example
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+dist/
+.vercel/
+.DS_Store
+.pytest_cache/
+.vercel

@@ -1,0 +1,1078 @@
+[
+  {
+    "id": "weeks",
+    "brand": "Hobonichi",
+    "name": "Techo Weeks",
+    "width": 94,
+    "height": 188,
+    "size": "Weeks",
+    "paper": "Tomoe River",
+    "layout": "Horizontal weekly",
+    "color": "#657457",
+    "url": "https://www.1101.com/store/techo/en/2027/all_about/weeks/",
+    "sections": [
+      {
+        "id": "monthly",
+        "label": "Monthly",
+        "description": "A Monday-start monthly calendar over two pages, with 3.4 mm grid. Covers December 2026 through March 2028.",
+        "typeKey": "monthly_calendar",
+        "previewKind": "monthly",
+        "pageCount": 32,
+        "gridMm": {
+          "x": 3.4,
+          "y": 3.4
+        },
+        "sourceUrl": "https://www.1101.com/store/techo/en/2027/pc/detail_cover/wb27_paperfjade/"
+      },
+      {
+        "id": "weekly",
+        "label": "Weekly",
+        "description": "Seven horizontal day spaces on the left; 3.55 mm grid notes on the right. Includes a quote and mini calendar.",
+        "typeKey": "weekly_schedule",
+        "previewKind": "weekly",
+        "pageCount": 114,
+        "gridMm": {
+          "x": 3.55,
+          "y": 3.55
+        },
+        "sourceUrl": "https://www.1101.com/store/techo/en/2027/pc/detail_cover/wb27_paperfjade/"
+      },
+      {
+        "id": "notes",
+        "label": "Notes",
+        "description": "75 numbered memo pages with 3.55 mm grid in this English regular Weeks edition.",
+        "typeKey": "notes",
+        "previewKind": "notes",
+        "pageCount": 75,
+        "gridMm": {
+          "x": 3.55,
+          "y": 3.55
+        },
+        "sourceUrl": "https://www.1101.com/store/techo/en/2027/pc/detail_cover/wb27_paperfjade/"
+      },
+      {
+        "id": "yearly_calendar",
+        "label": "Year calendars",
+        "description": "Reference calendars for 2026, 2027 and 2028.",
+        "typeKey": "yearly_calendar",
+        "previewKind": null,
+        "gridMm": null,
+        "pageCount": null,
+        "sourceUrl": "https://www.1101.com/store/techo/en/2027/pc/detail_cover/wb27_paperfjade/"
+      },
+      {
+        "id": "yearly_index",
+        "label": "Yearly index",
+        "description": "Long-term planning index for January–December 2027.",
+        "typeKey": "yearly_index",
+        "previewKind": null,
+        "gridMm": null,
+        "pageCount": 2,
+        "sourceUrl": "https://www.1101.com/store/techo/en/2027/pc/detail_cover/wb27_paperfjade/"
+      },
+      {
+        "id": "reference",
+        "label": "Bonus pages",
+        "description": "Additional reference and personal-list pages, including My 100 and a 365 Days Check-Off Sheet. Contents are specific to the English edition.",
+        "typeKey": "reference",
+        "previewKind": null,
+        "gridMm": null,
+        "pageCount": null,
+        "sourceUrl": "https://www.1101.com/store/techo/en/2027/pc/detail_cover/wb27_paperfjade/"
+      }
+    ],
+    "edition": "2027",
+    "daily": false,
+    "weekly": true,
+    "quotes": true,
+    "grid": "3.4 mm monthly; 3.55 mm weekly memo and notes",
+    "dimensions": "94 × 188 mm",
+    "summary": "A slim weekly planner with a notes page beside every week.",
+    "caution": "Regular English Weeks with 75 memo pages. Japanese Weeks and Weeks Mega have different memo allowances; cover variants can differ in weight and thickness.",
+    "sizeNote": "Published closed-book dimensions for this exact English edition: 94 × 188 × 10 mm. An external cover adds bulk.",
+    "specUrl": "https://www.1101.com/store/techo/en/2027/pc/detail_cover/wb27_paperfjade/",
+    "recommendation": {
+      "notesAmount": "some",
+      "structure": "minimal",
+      "basis": "Paper Room editorial classification; not a manufacturer specification."
+    },
+    "thicknessMm": 10,
+    "weightGrams": 131,
+    "weightApproximate": true,
+    "pageCount": 240,
+    "memoPageCount": 75,
+    "sheetCount": null,
+    "language": "English",
+    "weekStart": "Monday",
+    "startMonth": 1,
+    "brandCountry": "Japan",
+    "manufacturedIn": null,
+    "brandCountrySource": "https://www.1101.com/recruitment/20260213/en/index.html",
+    "manufacturingSource": null,
+    "verification": {
+      "checkedOn": "2026-12-06",
+      "sources": [
+        "https://www.1101.com/store/techo/en/2027/pc/detail_cover/wb27_paperfjade/",
+        "https://www.1101.com/store/techo/en/2027/all_about/weeks/",
+        "https://www.1101.com/recruitment/20260213/en/index.html"
+      ],
+      "inventoryScope": "Documented planning, tracking, notes and reference groups. Bonus pages may be grouped; this is not a page-by-page transcription.",
+      "unknownFields": [
+        "manufacturedIn",
+        "someSectionGridSpacing"
+      ],
+      "presentationFields": [
+        "color"
+      ]
+    },
+    "variant": "Frosty Jade hardcover · English · January start · Monday start"
+  },
+  {
+    "id": "cousin",
+    "brand": "Hobonichi",
+    "name": "Techo Cousin",
+    "width": 148,
+    "height": 210,
+    "size": "A5",
+    "paper": "Tomoe River",
+    "layout": "Daily + vertical weekly",
+    "color": "#c6b48a",
+    "url": "https://www.1101.com/store/techo/en/2027/all_about/cousin/",
+    "sections": [
+      {
+        "id": "monthly",
+        "label": "Monthly",
+        "description": "A month across two pages, with graph ruling and a Monday-start calendar.",
+        "typeKey": "monthly_calendar",
+        "previewKind": "monthly",
+        "pageCount": 32,
+        "gridMm": {
+          "x": 3.7,
+          "y": 3.7
+        },
+        "sourceUrl": "https://www.1101.com/store/techo/en/2027/pc/detail_cover/cb27_jan_en/"
+      },
+      {
+        "id": "weekly",
+        "label": "Weekly",
+        "description": "A vertical weekly spread with a timetable running from 5 AM to 4 AM the following day.",
+        "typeKey": "weekly_schedule",
+        "previewKind": "weekly",
+        "pageCount": 106,
+        "gridMm": {
+          "x": 3.7,
+          "y": 3.7
+        },
+        "sourceUrl": "https://www.1101.com/store/techo/en/2027/pc/detail_cover/cb27_jan_en/"
+      },
+      {
+        "id": "daily",
+        "label": "Daily",
+        "description": "A dated page per day with checkboxes, a 24-hour timetable and 3.7 mm grid. The English edition includes one quote per two-page spread.",
+        "typeKey": "daily_page",
+        "previewKind": "daily",
+        "pageCount": null,
+        "gridMm": {
+          "x": 3.7,
+          "y": 3.7
+        },
+        "sourceUrl": "https://www.1101.com/store/techo/en/2027/pc/detail_cover/cb27_jan_en/"
+      },
+      {
+        "id": "notes",
+        "label": "Notes",
+        "description": "6 memo pages in this English edition.",
+        "typeKey": "notes",
+        "previewKind": "notes",
+        "gridMm": {
+          "x": 3.7,
+          "y": 3.7
+        },
+        "pageCount": 6,
+        "sourceUrl": "https://www.1101.com/store/techo/en/2027/pc/detail_cover/cb27_jan_en/"
+      },
+      {
+        "id": "monthly_notes",
+        "label": "Month notes",
+        "description": "A planning and note-taking page at the beginning of each month.",
+        "typeKey": "monthly_notes",
+        "previewKind": null,
+        "gridMm": null,
+        "pageCount": null,
+        "sourceUrl": "https://www.1101.com/store/techo/en/2027/pc/detail_cover/cb27_jan_en/"
+      },
+      {
+        "id": "yearly_calendar",
+        "label": "Year calendars",
+        "description": "Reference calendars for 2026, 2027 and 2028.",
+        "typeKey": "yearly_calendar",
+        "previewKind": null,
+        "gridMm": null,
+        "pageCount": null,
+        "sourceUrl": "https://www.1101.com/store/techo/en/2027/pc/detail_cover/cb27_jan_en/"
+      },
+      {
+        "id": "yearly_index",
+        "label": "Yearly index",
+        "description": "Long-term planning index for January–December 2027.",
+        "typeKey": "yearly_index",
+        "previewKind": null,
+        "gridMm": null,
+        "pageCount": 4,
+        "sourceUrl": "https://www.1101.com/store/techo/en/2027/pc/detail_cover/cb27_jan_en/"
+      },
+      {
+        "id": "reference",
+        "label": "Bonus pages",
+        "description": "Additional reference and personal-list pages, including My 100 and a 365 Days Check-Off Sheet. Contents are specific to the English edition.",
+        "typeKey": "reference",
+        "previewKind": null,
+        "gridMm": null,
+        "pageCount": null,
+        "sourceUrl": "https://www.1101.com/store/techo/en/2027/pc/detail_cover/cb27_jan_en/"
+      }
+    ],
+    "edition": "2027",
+    "daily": true,
+    "weekly": true,
+    "quotes": true,
+    "grid": "3.7 mm",
+    "dimensions": "148 × 210 mm",
+    "summary": "Monthly, vertical weekly, and dated daily planning in one A5 book.",
+    "caution": "A larger daily book; more space to fill every day.",
+    "sizeNote": "Published closed-book dimensions for this exact English edition: 148 × 210 × 18 mm. An external cover adds bulk.",
+    "recommendation": {
+      "notesAmount": "few",
+      "structure": "guided",
+      "basis": "Paper Room editorial classification; not a manufacturer specification."
+    },
+    "thicknessMm": 18,
+    "weightGrams": 445,
+    "weightApproximate": true,
+    "pageCount": 544,
+    "memoPageCount": 6,
+    "sheetCount": null,
+    "language": "English",
+    "weekStart": "Monday",
+    "startMonth": 1,
+    "brandCountry": "Japan",
+    "manufacturedIn": null,
+    "brandCountrySource": "https://www.1101.com/recruitment/20260213/en/index.html",
+    "manufacturingSource": null,
+    "specUrl": "https://www.1101.com/store/techo/en/2027/pc/detail_cover/cb27_jan_en/",
+    "verification": {
+      "checkedOn": "2026-12-06",
+      "sources": [
+        "https://www.1101.com/store/techo/en/2027/pc/detail_cover/cb27_jan_en/",
+        "https://www.1101.com/store/techo/en/2027/all_about/cousin/",
+        "https://www.1101.com/recruitment/20260213/en/index.html"
+      ],
+      "inventoryScope": "Documented planning, tracking, notes and reference groups. Bonus pages may be grouped; this is not a page-by-page transcription.",
+      "unknownFields": [
+        "manufacturedIn",
+        "someSectionGridSpacing"
+      ],
+      "presentationFields": [
+        "color"
+      ]
+    },
+    "variant": "English · full-year book · January start · Monday start"
+  },
+  {
+    "id": "common",
+    "brand": "Sterling Ink",
+    "name": "Common Planner B6",
+    "width": 128,
+    "height": 182,
+    "size": "B6",
+    "paper": "Tomoe River · 52 gsm · white · Sanzen",
+    "layout": "Vertical weekly",
+    "color": "#967365",
+    "url": "https://sterling-ink.com/products/b6-vertical-full-year-2027-common-planner",
+    "sections": [
+      {
+        "id": "monthly",
+        "label": "Monthly",
+        "description": "A month over two pages. The 2027 edition covers December 2026 through January 2028.",
+        "typeKey": "monthly_calendar",
+        "previewKind": "monthly",
+        "pageCount": null,
+        "gridMm": {
+          "x": 3.7,
+          "y": 3.9
+        },
+        "sourceUrl": "https://sterling-ink.com/products/b6-vertical-full-year-2027-common-planner"
+      },
+      {
+        "id": "weekly",
+        "label": "Weekly",
+        "description": "A vertical weekly spread, including weekends. No printed holidays or moon phases.",
+        "typeKey": "weekly_schedule",
+        "previewKind": "weekly",
+        "pageCount": null,
+        "gridMm": {
+          "x": 3.7,
+          "y": 3.9
+        },
+        "sourceUrl": "https://sterling-ink.com/products/b6-vertical-full-year-2027-common-planner"
+      },
+      {
+        "id": "notes",
+        "label": "Notes",
+        "description": "368 numbered blank grid pages in the full-year edition. These are not dated daily pages.",
+        "typeKey": "notes",
+        "previewKind": "notes",
+        "pageCount": 368,
+        "gridMm": {
+          "x": 3.7,
+          "y": 3.9
+        },
+        "sourceUrl": "https://sterling-ink.com/products/b6-vertical-full-year-2027-common-planner"
+      },
+      {
+        "id": "yearly_calendar",
+        "label": "Year calendar",
+        "description": "A 2027 reference calendar.",
+        "typeKey": "yearly_calendar",
+        "previewKind": null,
+        "gridMm": null,
+        "pageCount": null,
+        "sourceUrl": "https://sterling-ink.com/products/b6-vertical-full-year-2027-common-planner"
+      },
+      {
+        "id": "vision_board",
+        "label": "Blank spreads",
+        "description": "Blank spreads for a vision board, index or word of the year.",
+        "typeKey": "vision_board",
+        "previewKind": null,
+        "gridMm": null,
+        "pageCount": null,
+        "sourceUrl": "https://sterling-ink.com/products/b6-vertical-full-year-2027-common-planner"
+      },
+      {
+        "id": "goal_planning",
+        "label": "Goals",
+        "description": "Two goal-breakdown spreads.",
+        "typeKey": "goal_planning",
+        "previewKind": null,
+        "gridMm": null,
+        "pageCount": null,
+        "sourceUrl": "https://sterling-ink.com/products/b6-vertical-full-year-2027-common-planner"
+      },
+      {
+        "id": "yearly_tracker",
+        "label": "Yearly tracker",
+        "description": "A two-page yearly tracker with weekends highlighted.",
+        "typeKey": "yearly_tracker",
+        "previewKind": null,
+        "gridMm": null,
+        "pageCount": 2,
+        "sourceUrl": "https://sterling-ink.com/products/b6-vertical-full-year-2027-common-planner"
+      },
+      {
+        "id": "quarterly_planning",
+        "label": "Quarterly",
+        "description": "Eight quarterly pages, two for each quarter.",
+        "typeKey": "quarterly_planning",
+        "previewKind": null,
+        "gridMm": null,
+        "pageCount": 8,
+        "sourceUrl": "https://sterling-ink.com/products/b6-vertical-full-year-2027-common-planner"
+      }
+    ],
+    "edition": "2027",
+    "daily": false,
+    "weekly": true,
+    "quotes": null,
+    "grid": "3.7 × 3.9 mm",
+    "dimensions": "128 × 182 mm",
+    "summary": "A weekly planner with a large, flexible grid notebook at the back.",
+    "caution": "Full-year edition shown: 520 pages. Compact has a different notes allowance.",
+    "sizeNote": "Published B6 book dimensions, 19 mm thick.",
+    "variant": "Vertical · full year · softcover · January start · Monday start · 520 pages",
+    "recommendation": {
+      "notesAmount": "lots",
+      "structure": "minimal",
+      "basis": "Paper Room editorial classification; not a manufacturer specification."
+    },
+    "thicknessMm": 19,
+    "weightGrams": 334,
+    "weightApproximate": false,
+    "pageCount": 520,
+    "memoPageCount": 368,
+    "sheetCount": null,
+    "language": null,
+    "weekStart": "Monday",
+    "startMonth": 1,
+    "brandCountry": null,
+    "manufacturedIn": null,
+    "brandCountrySource": null,
+    "manufacturingSource": null,
+    "specUrl": "https://sterling-ink.com/products/b6-vertical-full-year-2027-common-planner",
+    "verification": {
+      "checkedOn": "2026-12-06",
+      "sources": [
+        "https://sterling-ink.com/products/b6-vertical-full-year-2027-common-planner"
+      ],
+      "inventoryScope": "Documented planning, tracking, notes and reference groups. Bonus pages may be grouped; this is not a page-by-page transcription.",
+      "unknownFields": [
+        "language",
+        "brandCountry",
+        "manufacturedIn",
+        "quotes",
+        "someSectionGridSpacing"
+      ],
+      "presentationFields": [
+        "color"
+      ]
+    }
+  },
+  {
+    "id": "aura",
+    "brand": "Aura Estelle",
+    "name": "Daily Magnet A5",
+    "width": 148,
+    "height": 210,
+    "size": "A5",
+    "paper": "Tomoe River · 52 gsm · white · Sanzen",
+    "layout": "Daily + weekly overview",
+    "color": "#465b4b",
+    "url": "https://www.auraestelle.com/products/2027-a5-daily-magnet-planner",
+    "sections": [
+      {
+        "id": "monthly",
+        "label": "Monthly",
+        "description": "A two-page monthly calendar for each month, with 4 mm grid.",
+        "typeKey": "monthly_calendar",
+        "previewKind": "monthly",
+        "pageCount": null,
+        "gridMm": {
+          "x": 4,
+          "y": 4
+        },
+        "sourceUrl": "https://www.auraestelle.com/products/2027-a5-daily-magnet-planner"
+      },
+      {
+        "id": "monthly_tracker",
+        "label": "Monthly tracker",
+        "description": "Two monthly tracker pages in each monthly group.",
+        "typeKey": "monthly_tracker",
+        "previewKind": null,
+        "gridMm": null,
+        "pageCount": null,
+        "sourceUrl": "https://www.auraestelle.com/products/2027-a5-daily-magnet-planner"
+      },
+      {
+        "id": "weekly",
+        "label": "Weekly overview",
+        "description": "A one-page weekly overview appears before the daily pages for that week.",
+        "typeKey": "weekly_schedule",
+        "previewKind": "weekly",
+        "pageCount": null,
+        "gridMm": {
+          "x": 3.81,
+          "y": 3.81
+        },
+        "sourceUrl": "https://www.auraestelle.com/products/2027-a5-daily-magnet-planner"
+      },
+      {
+        "id": "daily",
+        "label": "Daily",
+        "description": "A dated daily page with a timeline and a separate writing area.",
+        "typeKey": "daily_page",
+        "previewKind": "daily",
+        "pageCount": null,
+        "gridMm": null,
+        "sourceUrl": "https://www.auraestelle.com/products/2027-a5-daily-magnet-planner"
+      },
+      {
+        "id": "notes",
+        "label": "Notes",
+        "description": "Two blank grid pages within each month, plus 30 extra blank grid pages at the back. Blank grid ruling is 3.81 mm.",
+        "typeKey": "notes",
+        "previewKind": "notes",
+        "pageCount": null,
+        "gridMm": {
+          "x": 3.81,
+          "y": 3.81
+        },
+        "sourceUrl": "https://www.auraestelle.com/products/2027-a5-daily-magnet-planner"
+      },
+      {
+        "id": "yearly_calendar",
+        "label": "Year calendar",
+        "description": "A one-page 2027 reference calendar.",
+        "typeKey": "yearly_calendar",
+        "previewKind": null,
+        "gridMm": null,
+        "pageCount": 1,
+        "sourceUrl": "https://www.auraestelle.com/products/2027-a5-daily-magnet-planner"
+      },
+      {
+        "id": "yearly_overview",
+        "label": "Year overview",
+        "description": "A two-page yearly overview.",
+        "typeKey": "yearly_overview",
+        "previewKind": null,
+        "gridMm": null,
+        "pageCount": 2,
+        "sourceUrl": "https://www.auraestelle.com/products/2027-a5-daily-magnet-planner"
+      },
+      {
+        "id": "yearly_goals",
+        "label": "Year goals",
+        "description": "Two yearly goal pages.",
+        "typeKey": "yearly_goals",
+        "previewKind": null,
+        "gridMm": null,
+        "pageCount": 2,
+        "sourceUrl": "https://www.auraestelle.com/products/2027-a5-daily-magnet-planner"
+      }
+    ],
+    "edition": "2027",
+    "daily": true,
+    "weekly": true,
+    "quotes": null,
+    "grid": "4 mm yearly and monthly; 3.81 mm weekly and blank grid",
+    "dimensions": "148 × 210 mm",
+    "summary": "Monthly trackers, weekly overviews, and dated daily pages grouped by month.",
+    "caution": "544 pages and 20 mm thick. This weekly overview is not a seven-column timetable.",
+    "sizeNote": "Published A5 book dimensions, 20 mm thick.",
+    "variant": "Dated Daily A5 · January–December 2027 · Monday start · 544 pages",
+    "recommendation": {
+      "notesAmount": "some",
+      "structure": "guided",
+      "basis": "Paper Room editorial classification; not a manufacturer specification."
+    },
+    "thicknessMm": 20,
+    "weightGrams": null,
+    "weightApproximate": null,
+    "pageCount": 544,
+    "memoPageCount": null,
+    "sheetCount": null,
+    "language": null,
+    "weekStart": "Monday",
+    "startMonth": 1,
+    "brandCountry": "Canada",
+    "manufacturedIn": "Japan",
+    "brandCountrySource": "https://www.auraestelle.com/pages/aura-estelle-our-story",
+    "manufacturingSource": "https://www.auraestelle.com/pages/aura-estelle-our-story",
+    "specUrl": "https://www.auraestelle.com/products/2027-a5-daily-magnet-planner",
+    "verification": {
+      "checkedOn": "2026-12-06",
+      "sources": [
+        "https://www.auraestelle.com/products/2027-a5-daily-magnet-planner",
+        "https://www.auraestelle.com/pages/aura-estelle-our-story"
+      ],
+      "inventoryScope": "Documented planning, tracking, notes and reference groups. Bonus pages may be grouped; this is not a page-by-page transcription.",
+      "unknownFields": [
+        "weightGrams",
+        "memoPageCount",
+        "language",
+        "quotes",
+        "someSectionGridSpacing"
+      ],
+      "presentationFields": [
+        "color"
+      ]
+    }
+  },
+  {
+    "id": "original",
+    "brand": "Hobonichi",
+    "name": "Techo Original",
+    "width": 105,
+    "height": 148,
+    "size": "A6",
+    "paper": "Tomoe River",
+    "layout": "Daily",
+    "color": "#c7b291",
+    "url": "https://www.1101.com/store/techo/en/2027/all_about/original/",
+    "sections": [
+      {
+        "id": "monthly",
+        "label": "Monthly",
+        "description": "A two-page monthly calendar; 3.45 mm ruling in the monthly section.",
+        "typeKey": "monthly_calendar",
+        "previewKind": "monthly",
+        "pageCount": 32,
+        "gridMm": {
+          "x": 3.45,
+          "y": 3.45
+        },
+        "sourceUrl": "https://www.1101.com/store/techo/en/2027/pc/detail_cover/ob27_jan_en/"
+      },
+      {
+        "id": "daily",
+        "label": "Daily",
+        "description": "A dated page per day with checkboxes, a 24-hour timetable and 3.7 mm grid. The English edition includes one quote per two-page spread.",
+        "typeKey": "daily_page",
+        "previewKind": "daily",
+        "pageCount": null,
+        "gridMm": {
+          "x": 3.7,
+          "y": 3.7
+        },
+        "sourceUrl": "https://www.1101.com/store/techo/en/2027/pc/detail_cover/ob27_jan_en/"
+      },
+      {
+        "id": "notes",
+        "label": "Notes",
+        "description": "17 memo pages in this English edition.",
+        "typeKey": "notes",
+        "previewKind": "notes",
+        "gridMm": {
+          "x": 3.7,
+          "y": 3.7
+        },
+        "pageCount": 17,
+        "sourceUrl": "https://www.1101.com/store/techo/en/2027/pc/detail_cover/ob27_jan_en/"
+      },
+      {
+        "id": "monthly_notes",
+        "label": "Month notes",
+        "description": "A planning and note-taking page at the beginning of each month.",
+        "typeKey": "monthly_notes",
+        "previewKind": null,
+        "gridMm": null,
+        "pageCount": null,
+        "sourceUrl": "https://www.1101.com/store/techo/en/2027/pc/detail_cover/ob27_jan_en/"
+      },
+      {
+        "id": "yearly_calendar",
+        "label": "Year calendars",
+        "description": "Reference calendars for 2026, 2027 and 2028.",
+        "typeKey": "yearly_calendar",
+        "previewKind": null,
+        "gridMm": null,
+        "pageCount": null,
+        "sourceUrl": "https://www.1101.com/store/techo/en/2027/pc/detail_cover/ob27_jan_en/"
+      },
+      {
+        "id": "yearly_index",
+        "label": "Yearly index",
+        "description": "Long-term planning index covering December 2026 through March 2028.",
+        "typeKey": "yearly_index",
+        "previewKind": null,
+        "gridMm": null,
+        "pageCount": 8,
+        "sourceUrl": "https://www.1101.com/store/techo/en/2027/pc/detail_cover/ob27_jan_en/"
+      },
+      {
+        "id": "reference",
+        "label": "Bonus pages",
+        "description": "Additional reference and personal-list pages, including My 100 and a 365 Days Check-Off Sheet. Contents are specific to the English edition.",
+        "typeKey": "reference",
+        "previewKind": null,
+        "gridMm": null,
+        "pageCount": null,
+        "sourceUrl": "https://www.1101.com/store/techo/en/2027/pc/detail_cover/ob27_jan_en/"
+      }
+    ],
+    "edition": "2027",
+    "daily": true,
+    "weekly": false,
+    "quotes": true,
+    "grid": "3.45 mm monthly; 3.7 mm daily and memo",
+    "dimensions": "105 × 148 mm",
+    "summary": "A compact dated daily book, with monthly calendars.",
+    "caution": "No built-in weekly schedule. It is not a smaller Cousin.",
+    "sizeNote": "Published closed-book dimensions for this exact English edition: 105 × 148 × 15 mm. An external cover adds bulk.",
+    "recommendation": {
+      "notesAmount": "few",
+      "structure": "guided",
+      "basis": "Paper Room editorial classification; not a manufacturer specification."
+    },
+    "thicknessMm": 15,
+    "weightGrams": 195,
+    "weightApproximate": true,
+    "pageCount": 464,
+    "memoPageCount": 17,
+    "sheetCount": null,
+    "language": "English",
+    "weekStart": "Monday",
+    "startMonth": 1,
+    "brandCountry": "Japan",
+    "manufacturedIn": null,
+    "brandCountrySource": "https://www.1101.com/recruitment/20260213/en/index.html",
+    "manufacturingSource": null,
+    "specUrl": "https://www.1101.com/store/techo/en/2027/pc/detail_cover/ob27_jan_en/",
+    "verification": {
+      "checkedOn": "2026-12-06",
+      "sources": [
+        "https://www.1101.com/store/techo/en/2027/pc/detail_cover/ob27_jan_en/",
+        "https://www.1101.com/store/techo/en/2027/all_about/original/",
+        "https://www.1101.com/recruitment/20260213/en/index.html"
+      ],
+      "inventoryScope": "Documented planning, tracking, notes and reference groups. Bonus pages may be grouped; this is not a page-by-page transcription.",
+      "unknownFields": [
+        "manufacturedIn",
+        "someSectionGridSpacing"
+      ],
+      "presentationFields": [
+        "color"
+      ]
+    },
+    "variant": "English · full-year book · January start · Monday start"
+  },
+  {
+    "id": "jibun",
+    "brand": "Kokuyo",
+    "name": "Jibun Techo Standard",
+    "width": 130,
+    "height": 210,
+    "size": "A5 Slim",
+    "paper": "Kokuyo THIN",
+    "layout": "24-hour vertical weekly",
+    "color": "#82918b",
+    "url": "https://www.kokuyo.com/en/stationery/series/jibun-techo/standard/",
+    "sections": [
+      {
+        "id": "monthly",
+        "label": "Monthly",
+        "description": "A monthly block calendar with a checklist margin and space below for notes.",
+        "typeKey": "monthly_calendar",
+        "previewKind": "monthly",
+        "pageCount": null,
+        "gridMm": null,
+        "sourceUrl": "https://www.kokuyo.com/en/stationery/category/diary/diary/23222/"
+      },
+      {
+        "id": "weekly",
+        "label": "Weekly",
+        "description": "A 24-hour vertical week, with a checklist margin and dedicated tracking areas.",
+        "typeKey": "weekly_schedule",
+        "previewKind": "weekly",
+        "pageCount": null,
+        "gridMm": null,
+        "sourceUrl": "https://www.kokuyo.com/en/stationery/category/diary/diary/23222/"
+      },
+      {
+        "id": "project",
+        "label": "Projects",
+        "description": "Two months of project planning across a spread, with daily columns.",
+        "typeKey": "project_tracker",
+        "previewKind": "project",
+        "pageCount": null,
+        "gridMm": null,
+        "sourceUrl": "https://www.kokuyo.com/en/stationery/category/diary/diary/23222/"
+      },
+      {
+        "id": "reference",
+        "label": "Lists & reference",
+        "description": "Additional list and reference pages; see the manufacturer’s sample pages for this DIARY edition.",
+        "typeKey": "reference",
+        "previewKind": null,
+        "gridMm": null,
+        "pageCount": null,
+        "sourceUrl": "https://www.kokuyo.com/en/stationery/category/diary/diary/23222/"
+      }
+    ],
+    "edition": "2027",
+    "daily": false,
+    "weekly": true,
+    "quotes": null,
+    "grid": "See official sample",
+    "dimensions": "130 × 210 mm",
+    "summary": "A highly structured weekly planner with trackers and project pages.",
+    "caution": "No dated daily pages. LIFE and IDEA are separate companion booklets.",
+    "sizeNote": "130 × 210 mm coverless DIARY refill. Do not use these dimensions for the larger covered product.",
+    "variant": "Standard DIARY · A5 Slim · coverless refill · January-start edition",
+    "specUrl": "https://www.kokuyo.com/en/stationery/category/diary/diary/23222/",
+    "recommendation": {
+      "notesAmount": "few",
+      "structure": "guided",
+      "basis": "Paper Room editorial classification; not a manufacturer specification."
+    },
+    "thicknessMm": null,
+    "weightGrams": null,
+    "weightApproximate": null,
+    "pageCount": null,
+    "memoPageCount": null,
+    "sheetCount": 112,
+    "language": null,
+    "weekStart": "Monday",
+    "startMonth": 1,
+    "brandCountry": "Japan",
+    "manufacturedIn": null,
+    "brandCountrySource": "https://www.kokuyo.com/en/about/company-overview/",
+    "manufacturingSource": null,
+    "verification": {
+      "checkedOn": "2026-12-06",
+      "sources": [
+        "https://www.kokuyo.com/en/stationery/category/diary/diary/23222/",
+        "https://www.kokuyo.com/en/stationery/series/jibun-techo/standard/",
+        "https://www.kokuyo.com/en/about/company-overview/"
+      ],
+      "inventoryScope": "Documented planning, tracking, notes and reference groups. Bonus pages may be grouped; this is not a page-by-page transcription.",
+      "unknownFields": [
+        "thicknessMm",
+        "weightGrams",
+        "memoPageCount",
+        "pageCount",
+        "manufacturedIn",
+        "quotes",
+        "language",
+        "someSectionGridSpacing"
+      ],
+      "presentationFields": [
+        "color"
+      ]
+    }
+  },
+  {
+    "id": "biz",
+    "brand": "Kokuyo",
+    "name": "Jibun Techo Biz",
+    "width": 130,
+    "height": 210,
+    "size": "A5 Slim",
+    "paper": "Kokuyo MIO",
+    "layout": "24-hour vertical weekly",
+    "color": "#48565b",
+    "url": "https://www.kokuyo.com/en/stationery/series/jibun-techo/biz/",
+    "sections": [
+      {
+        "id": "monthly",
+        "label": "Monthly",
+        "description": "A monthly block calendar in the Biz line’s restrained colour scheme.",
+        "typeKey": "monthly_calendar",
+        "previewKind": "monthly",
+        "pageCount": null,
+        "gridMm": null,
+        "sourceUrl": "https://www.kokuyo.com/en/stationery/category/diary/diary/23220/"
+      },
+      {
+        "id": "weekly",
+        "label": "Weekly",
+        "description": "A 24-hour vertical week, with a checklist margin and dedicated tracking areas.",
+        "typeKey": "weekly_schedule",
+        "previewKind": "weekly",
+        "pageCount": null,
+        "gridMm": null,
+        "sourceUrl": "https://www.kokuyo.com/en/stationery/category/diary/diary/23220/"
+      },
+      {
+        "id": "project",
+        "label": "Projects",
+        "description": "Two months of project planning across a spread, with daily columns.",
+        "typeKey": "project_tracker",
+        "previewKind": "project",
+        "pageCount": null,
+        "gridMm": null,
+        "sourceUrl": "https://www.kokuyo.com/en/stationery/category/diary/diary/23220/"
+      },
+      {
+        "id": "reference",
+        "label": "Lists & reference",
+        "description": "Additional list and reference pages; see the manufacturer’s sample pages for this DIARY edition.",
+        "typeKey": "reference",
+        "previewKind": null,
+        "gridMm": null,
+        "pageCount": null,
+        "sourceUrl": "https://www.kokuyo.com/en/stationery/category/diary/diary/23220/"
+      }
+    ],
+    "edition": "2027",
+    "daily": false,
+    "weekly": true,
+    "quotes": null,
+    "grid": "See official sample",
+    "dimensions": "130 × 210 mm",
+    "summary": "Jibun’s structured planning with a restrained style and MIO paper.",
+    "caution": "No dated daily pages. MIO is different paper from Standard’s THIN.",
+    "sizeNote": "130 × 210 mm coverless DIARY refill. Do not use these dimensions for the larger covered product.",
+    "variant": "Biz DIARY · A5 Slim · coverless refill · January-start edition",
+    "specUrl": "https://www.kokuyo.com/en/stationery/category/diary/diary/23220/",
+    "recommendation": {
+      "notesAmount": "few",
+      "structure": "guided",
+      "basis": "Paper Room editorial classification; not a manufacturer specification."
+    },
+    "thicknessMm": null,
+    "weightGrams": null,
+    "weightApproximate": null,
+    "pageCount": null,
+    "memoPageCount": null,
+    "sheetCount": 104,
+    "language": null,
+    "weekStart": "Monday",
+    "startMonth": 1,
+    "brandCountry": "Japan",
+    "manufacturedIn": null,
+    "brandCountrySource": "https://www.kokuyo.com/en/about/company-overview/",
+    "manufacturingSource": null,
+    "verification": {
+      "checkedOn": "2026-12-06",
+      "sources": [
+        "https://www.kokuyo.com/en/stationery/category/diary/diary/23220/",
+        "https://www.kokuyo.com/en/stationery/series/jibun-techo/biz/",
+        "https://www.kokuyo.com/en/about/company-overview/"
+      ],
+      "inventoryScope": "Documented planning, tracking, notes and reference groups. Bonus pages may be grouped; this is not a page-by-page transcription.",
+      "unknownFields": [
+        "thicknessMm",
+        "weightGrams",
+        "memoPageCount",
+        "pageCount",
+        "manufacturedIn",
+        "quotes",
+        "language",
+        "someSectionGridSpacing"
+      ],
+      "presentationFields": [
+        "color"
+      ]
+    }
+  },
+  {
+    "id": "common-a5",
+    "brand": "Sterling Ink",
+    "name": "Common Planner A5",
+    "width": 148,
+    "height": 210,
+    "size": "A5",
+    "paper": "Tomoe River · 52 gsm · white · Sanzen",
+    "layout": "Horizontal weekly",
+    "color": "#b39570",
+    "url": "https://sterling-ink.com/products/a5-horizontal-full-year-2027-common-planner",
+    "sections": [
+      {
+        "id": "monthly",
+        "label": "Monthly",
+        "description": "A month across two pages, from December 2026 through January 2028.",
+        "typeKey": "monthly_calendar",
+        "previewKind": "monthly",
+        "pageCount": null,
+        "gridMm": {
+          "x": 3.7,
+          "y": 3.9
+        },
+        "sourceUrl": "https://sterling-ink.com/products/a5-horizontal-full-year-2027-common-planner"
+      },
+      {
+        "id": "weekly",
+        "label": "Weekly",
+        "description": "All seven days on the left page; blank grid on the right page.",
+        "typeKey": "weekly_schedule",
+        "previewKind": "weekly",
+        "pageCount": null,
+        "gridMm": {
+          "x": 3.7,
+          "y": 3.9
+        },
+        "sourceUrl": "https://sterling-ink.com/products/a5-horizontal-full-year-2027-common-planner"
+      },
+      {
+        "id": "notes",
+        "label": "Notes",
+        "description": "Numbered blank grid pages for your own notes and daily logs. They are not predated daily pages.",
+        "typeKey": "notes",
+        "previewKind": "notes",
+        "pageCount": null,
+        "gridMm": {
+          "x": 3.7,
+          "y": 3.9
+        },
+        "sourceUrl": "https://sterling-ink.com/products/a5-horizontal-full-year-2027-common-planner"
+      },
+      {
+        "id": "yearly_calendar",
+        "label": "Year calendar",
+        "description": "A 2027 reference calendar.",
+        "typeKey": "yearly_calendar",
+        "previewKind": null,
+        "gridMm": null,
+        "pageCount": null,
+        "sourceUrl": "https://sterling-ink.com/products/a5-horizontal-full-year-2027-common-planner"
+      },
+      {
+        "id": "vision_board",
+        "label": "Blank spreads",
+        "description": "Blank spreads for a vision board, index or word of the year.",
+        "typeKey": "vision_board",
+        "previewKind": null,
+        "gridMm": null,
+        "pageCount": null,
+        "sourceUrl": "https://sterling-ink.com/products/a5-horizontal-full-year-2027-common-planner"
+      },
+      {
+        "id": "goal_planning",
+        "label": "Goals",
+        "description": "Two goal-breakdown spreads.",
+        "typeKey": "goal_planning",
+        "previewKind": null,
+        "gridMm": null,
+        "pageCount": null,
+        "sourceUrl": "https://sterling-ink.com/products/a5-horizontal-full-year-2027-common-planner"
+      },
+      {
+        "id": "yearly_tracker",
+        "label": "Yearly tracker",
+        "description": "A two-page yearly tracker with weekends highlighted.",
+        "typeKey": "yearly_tracker",
+        "previewKind": null,
+        "gridMm": null,
+        "pageCount": 2,
+        "sourceUrl": "https://sterling-ink.com/products/a5-horizontal-full-year-2027-common-planner"
+      },
+      {
+        "id": "quarterly_planning",
+        "label": "Quarterly",
+        "description": "Eight quarterly pages, two for each quarter.",
+        "typeKey": "quarterly_planning",
+        "previewKind": null,
+        "gridMm": null,
+        "pageCount": 8,
+        "sourceUrl": "https://sterling-ink.com/products/a5-horizontal-full-year-2027-common-planner"
+      }
+    ],
+    "edition": "2027",
+    "daily": false,
+    "weekly": true,
+    "quotes": null,
+    "grid": "3.7 × 3.9 mm",
+    "dimensions": "148 × 210 mm",
+    "summary": "A roomy horizontal weekly with an extensive blank grid section.",
+    "caution": "Full-year edition shown: 520 pages, not the compact or Complete edition.",
+    "sizeNote": "Published A5 book dimensions, 19 mm thick.",
+    "variant": "Horizontal · full year · softcover · January start · Monday start · 520 pages",
+    "recommendation": {
+      "notesAmount": "lots",
+      "structure": "minimal",
+      "basis": "Paper Room editorial classification; not a manufacturer specification."
+    },
+    "thicknessMm": 19,
+    "weightGrams": 438,
+    "weightApproximate": false,
+    "pageCount": 520,
+    "memoPageCount": null,
+    "sheetCount": null,
+    "language": null,
+    "weekStart": "Monday",
+    "startMonth": 1,
+    "brandCountry": null,
+    "manufacturedIn": null,
+    "brandCountrySource": null,
+    "manufacturingSource": null,
+    "specUrl": "https://sterling-ink.com/products/a5-horizontal-full-year-2027-common-planner",
+    "verification": {
+      "checkedOn": "2026-12-06",
+      "sources": [
+        "https://sterling-ink.com/products/a5-horizontal-full-year-2027-common-planner"
+      ],
+      "inventoryScope": "Documented planning, tracking, notes and reference groups. Bonus pages may be grouped; this is not a page-by-page transcription.",
+      "unknownFields": [
+        "memoPageCount",
+        "language",
+        "brandCountry",
+        "manufacturedIn",
+        "quotes",
+        "someSectionGridSpacing"
+      ],
+      "presentationFields": [
+        "color"
+      ]
+    }
+  }
+]
