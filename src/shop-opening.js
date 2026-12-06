@@ -10,7 +10,7 @@ export function startShopOpening() {
   layer.querySelector('.closed-title').textContent = 'Opening Paper Room…';
   layer.querySelector('.closed-copy').textContent = 'A moment while we get the shelves ready.';
   layer.querySelector('.closed-hanging-sign strong').textContent = 'OPENING';
-  layer.querySelector('.closed-hanging-sign > span').textContent = '開店準備中';
+  layer.querySelector('.closed-hanging-sign > span').textContent = 'Getting ready';
   document.body.append(layer);
 
   const app = document.querySelector('#app');
@@ -47,7 +47,7 @@ export function startShopOpening() {
     }
     layer.setAttribute('aria-busy', 'false');
     layer.querySelector('.closed-hanging-sign strong').textContent = 'OPEN';
-    layer.querySelector('.closed-hanging-sign > span').textContent = '営業中';
+    layer.querySelector('.closed-hanging-sign > span').textContent = 'Welcome in';
     layer.querySelector('.closed-title').textContent = 'Welcome to Paper Room.';
     layer.dataset.phase = 'opening';
     return new Promise(resolve => {

@@ -20,7 +20,7 @@ export function mountLiveCatalogue() {
   dialog.innerHTML = `
     <div class="live-catalogue-heading">
       <span class="live-catalogue-stamp">CATALOGUE / LIVE</span>
-      <button type="button" class="live-catalogue-close" aria-label="Close live catalogue">×</button>
+      <button type="button" class="live-catalogue-close" aria-label="Close live catalogue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
     </div>
     <button type="button" class="live-catalogue-back" hidden>← Back to results</button>
     <h2 id="live-catalogue-title">Find your format.</h2>

@@ -34,7 +34,8 @@
 .live-catalogue::backdrop { background: rgb(41 37 31 / 38%); }
 .live-catalogue-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .live-catalogue-stamp { font-size: 12px; letter-spacing: 1px; background: var(--lime); padding: 3px 8px; }
-.live-catalogue-close { width: 36px; height: 36px; flex-shrink: 0; border: 1px solid var(--edge); border-radius: 5px; font-size: 26px; background: transparent; color: inherit; }
+.live-catalogue-close { box-sizing: border-box; display: grid; place-items: center; width: 36px; height: 36px; padding: 0; flex-shrink: 0; border: 1px solid var(--edge); border-radius: 5px; line-height: 1; background: transparent; color: inherit; }
+.live-catalogue-close svg { display: block; width: 18px; height: 18px; }
 .live-catalogue h2 { margin: 0; font: 750 clamp(25px, 3vw, 34px)/1.2 var(--play-font); letter-spacing: -1px; }
 .live-catalogue p { margin: 0; }
 #live-catalogue-intro { color: var(--muted); }
