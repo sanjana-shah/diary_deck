@@ -1,6 +1,6 @@
 # Diary Deck (paper-room)
 
-An interactive bookshelf website for browsing and comparing paper planners, backed by a small API and a Postgres catalogue of verified planner specifications. The longer-term goal is a recommendation chatbot grounded in manufacturer documentation; see [PROJECT_PLAN.md](PROJECT_PLAN.md) for the roadmap.
+An interactive bookshelf website for browsing and comparing paper planners, backed by a small API and a Postgres catalogue of verified planner specifications. The longer-term goal is a recommendation chatbot grounded in manufacturer documentation.
 
 ## Stack
 
